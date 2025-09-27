@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: #007BFF;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 60px;
+  margin-right: 15px;
+}
+
+.container {
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#mensaje {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+table {
+  margin: 20px auto;
+  background: white;
+  border-collapse: collapse;
+  width: 90%;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
